@@ -35,9 +35,38 @@ git clone https://github.com/crm-datacrazy-io/skills.git
 cp -R skills/skills/datacrazy-implementacao ~/.claude/skills/
 ```
 
-### Claude.ai / app desktop
-1. Baixe o `.zip` da skill em [Releases](https://github.com/crm-datacrazy-io/skills/releases).
-2. Configurações → Capacidades → Skills → **Enviar skill** → selecione o `.zip`.
+### App do Claude (claude.ai no navegador ou app desktop)
+
+Funciona nos planos Free, Pro, Max, Team e Enterprise do Claude. A skill é enviada uma vez por conta.
+
+**1. Ligue a execução de código (uma vez só)**
+- Vá em **Settings → Capabilities** (Configurações → Capacidades).
+- Ative **Code execution and file creation**. No layout novo, o nome é **Create and edit files**.
+- Em conta **Team ou Enterprise**: se a opção não aparecer, peça ao administrador para liberar *Code execution* e *Skills* em **Organization settings → Plugins & skills**.
+
+**2. Baixe o `.zip` da skill**
+- Abra a página de [Releases](https://github.com/crm-datacrazy-io/skills/releases/latest) e baixe o `.zip` da skill que você quer (ex.: `datacrazy-implementacao.zip`).
+- **Não descompacte.** O arquivo vai do jeito que baixou.
+- **Não use** o botão verde *Code → Download ZIP* do GitHub. Ele baixa o repositório inteiro, e o Claude recusa.
+
+**3. Envie para o Claude**
+- Abra [claude.ai/customize/skills](https://claude.ai/customize/skills) (menu **Customize → Skills**).
+- Clique em **+** → **+ Create skill** → **Upload a skill**.
+- Selecione o `.zip` baixado.
+- A skill aparece na lista. Confira se a chave ao lado dela está **ligada**.
+
+**4. Conecte o Datacrazy**
+- Ligue o conector MCP do Datacrazy na conta do Claude (exige plano Datacrazy Essential, Pro ou Business).
+
+**5. Teste**
+- Abra uma conversa nova e peça, por exemplo: *"Acabei de assinar o Datacrazy e quero implementar tudo pelo Claude."*
+- O Claude deve avisar que está usando a skill.
+
+**Atualizar para uma versão nova:** em Customize → Skills, abra a skill → **...** → **Delete**. Depois envie o `.zip` novo (passo 3). No app a skill não se atualiza sozinha.
+
+**Usa também o Claude Code?** As skills ligadas no app aparecem sozinhas no Claude Code quando você entra com a mesma conta.
+
+> Os nomes dos menus estão em inglês, como na central de ajuda da Anthropic ([Use skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)). Com o Claude em português, os rótulos podem aparecer traduzidos. O link direto do passo 3 funciona em qualquer idioma.
 
 ## Estrutura
 ```

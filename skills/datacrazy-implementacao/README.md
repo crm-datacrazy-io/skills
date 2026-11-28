@@ -8,7 +8,7 @@ Transforma o Claude num **implantador do Datacrazy**: ele entende a operação d
 - Recomendado: um usuário administrador da conta acompanhando a conversa.
 
 ## Como instalar
-- **Claude.ai / app:** Configurações → Capacidades → Skills → **Enviar skill** → selecione o arquivo `datacrazy-implementacao.zip` (baixe em Releases do repositório).
+- **App do Claude (claude.ai ou desktop):** baixe `datacrazy-implementacao.zip` em [Releases](https://github.com/crm-datacrazy-io/skills/releases/latest), sem descompactar. Abra [claude.ai/customize/skills](https://claude.ai/customize/skills) → **+** → **+ Create skill** → **Upload a skill** e selecione o `.zip`. Antes disso, ative **Code execution and file creation** em Settings → Capabilities. Passo a passo completo no [README do repositório](../../README.md#app-do-claude-claudeai-no-navegador-ou-app-desktop).
 - **Claude Code:** `npx skills add crm-datacrazy-io/skills -g -y --agent claude-code`, ou copie a pasta `datacrazy-implementacao` para `~/.claude/skills/` (uso pessoal) ou em `.claude/skills/` do projeto.
 
 ## Como usar
