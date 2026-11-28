@@ -5,6 +5,8 @@ description: Construir, revisar, depurar e documentar automações (fluxos) no C
 
 # Automações do CRM Datacrazy
 
+> **Plano:** criar ou editar automações pelo **MCP** e chamar a **API REST** do Datacrazy em blocos API ou JavaScript exigem plano **Essential, Pro ou Business** (o Starter não tem MCP nem API REST). Importar JSON e montar na tela funcionam em qualquer plano. O número de automações também tem teto por plano: **8 no Starter, 20 no Essential, 80 no Pro e ilimitado no Business**. Limites completos e como usá-los em `referencia/planos.md`.
+
 Guia operacional do construtor de fluxos do Datacrazy (`crm.datacrazy.io/flow`), levantado de três fontes: o código e os textos de ajuda do editor, o JSON real de 74 automações e os modelos oficiais.
 
 ## Como o produto se organiza
