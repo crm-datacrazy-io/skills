@@ -6,6 +6,7 @@ Skills do Claude para quem usa o **CRM Datacrazy**. Cada skill ensina o Claude a
 | --- | --- | --- |
 | [datacrazy-implementacao](skills/datacrazy-implementacao) | Clientes e implantadores | Implementação completa da operação comercial em 11 fases: diagnóstico, onboarding, plano, estrutura, funis, automações, testes, go-live e operação contínua. |
 | [datacrazy-automacoes](skills/datacrazy-automacoes) | Quem monta automações | Construir, revisar, depurar e documentar automações (fluxos) do editor do Datacrazy, com validador de JSON e organizador de layout. Autor: Marcos Miranda. |
+| [datacrazy-api](skills/datacrazy-api) | Quem integra com o CRM | Consumir a API REST e o MCP do Datacrazy sem estourar limite, sem perder registro na paginação e sem gastar requisição à toa. Inclui as rotas de agentes de IA. Autor: Marcos Miranda ([licença MIT](skills/datacrazy-api/LICENSE)). |
 
 ## Pré-requisitos
 - Conta Datacrazy nos planos **Essential, Pro ou Business**. O **MCP Server não está disponível no Starter** ([datacrazy.io/planos](https://datacrazy.io/planos)).
