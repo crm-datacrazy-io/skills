@@ -8,8 +8,17 @@ Skills do Claude para quem usa o **CRM Datacrazy**. Cada skill ensina o Claude a
 | [datacrazy-automacoes](skills/datacrazy-automacoes) | Quem monta automações | Construir, revisar, depurar e documentar automações (fluxos) do editor do Datacrazy, com validador de JSON e organizador de layout. Autor: Marcos Miranda. |
 
 ## Pré-requisitos
-- Conta Datacrazy ativa.
+- Conta Datacrazy nos planos **Essential, Pro ou Business**. O **MCP Server não está disponível no Starter** ([datacrazy.io/planos](https://datacrazy.io/planos)).
 - Conector MCP do Datacrazy ligado no Claude.
+
+| Plano | MCP | Requisições/min no MCP |
+| --- | --- | --- |
+| Starter | ❌ | — |
+| Essential | ✅ | 15 |
+| Pro | ✅ | 30 |
+| Business | ✅ | 30 |
+
+Os limites de cada plano (funis, etapas, automações, conexões, usuários, leads) ficam em [`planos.md`](skills/datacrazy-implementacao/references/planos.md), conferidos em 28/11/2026.
 
 ## Instalar
 

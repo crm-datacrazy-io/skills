@@ -14,6 +14,7 @@
 5. Adicione uma linha na tabela do `README.md` da raiz e abra um pull request para a `main`.
 
 ## Regras
+- Toda skill que usa o MCP deixa explícito, no `SKILL.md` e no `README.md`, que o MCP exige plano **Essential, Pro ou Business**. Ela também respeita os limites do plano (funis, etapas, automações, conexões, usuários, leads e requisições/min): inclua uma cópia de `references/planos.md` (cada skill é instalada sozinha) e mantenha a data atualizada.
 - **Nunca** inclua tokens, chaves de API, senhas, IDs de contas reais ou dados de clientes. Use exemplos fictícios ("TESTE – Maria").
 - Use só nomes de ferramentas reais do MCP do Datacrazy.
 - Ações destrutivas ou externas (delete, envio de mensagem, ganho/perda) devem pedir confirmação.

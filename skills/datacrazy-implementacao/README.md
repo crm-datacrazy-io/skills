@@ -3,7 +3,7 @@
 Transforma o Claude num **implantador do Datacrazy**: ele entende a operação da empresa, monta e aprova o plano com a pessoa, configura o CRM pelo MCP e conduz, passo a passo, o que precisa ser feito na plataforma.
 
 ## Pré-requisitos
-- Conta Datacrazy ativa.
+- Conta Datacrazy nos planos **Essential, Pro ou Business**. O Starter não tem MCP ([datacrazy.io/planos](https://datacrazy.io/planos)).
 - **MCP do Datacrazy** conectado ao Claude (conector do Datacrazy).
 - Recomendado: um usuário administrador da conta acompanhando a conversa.
 
@@ -61,6 +61,7 @@ Basta pedir, por exemplo:
 | `references/acoes-manuais.md` | 10 guias passo a passo (WhatsApp, equipe, horários, ativação…) |
 | `references/modelos-por-segmento.md` | Modelos: varejo, educação, B2B/agência, saúde/estética, advocacia, imobiliária |
 | `references/lgpd-boas-praticas.md` | LGPD e boas práticas de mensagens |
+| `references/planos.md` | Limites de cada plano e como planejar dentro deles |
 | `references/armadilhas-api.md` | Armadilhas da API (contagem, paginação, lote, credenciais), **a validar** pelo MCP |
 | `references/importacao.md` | Importação de base |
 | `references/checklist-golive.md` | Checklist de go-live |
