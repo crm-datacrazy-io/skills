@@ -2,6 +2,8 @@
 
 Rotinas que a pessoa pode pedir ao Claude. Todas são leitura, a não ser que ela peça uma ação.
 
+**Antes de informar números**, veja `armadilhas-api.md` (a validar): uma página não é o total (item 1), há um teto de 10.000 no `skip` (item 2), filtro com nome errado devolve tudo (item 3) e a conversa vem sem as mensagens antigas (item 4).
+
 | Pedido | Como fazer |
 |---|---|
 | "Como está meu funil?" | `pipeline_stage_list` + `business_list_by_stage` por etapa → quantidade e valor por etapa |

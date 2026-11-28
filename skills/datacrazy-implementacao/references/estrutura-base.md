@@ -14,7 +14,7 @@ Padrão para todo recurso: `*_list` (com `search` quando houver) → se não exi
 
 ## Listas
 - `list_create(name, description?)`. Use para segmentos de disparo/campanha e bases importadas; tags para características.
-- Associar: `lead_add_list` / `lead_remove_list`.
+- Associar: `lead_add_list` / `lead_remove_list`. Não acrescente tag ou lista por atualização do lead, que pode substituir o conjunto inteiro (`armadilhas-api.md`, item 5, a validar).
 
 ## Campos adicionais
 - `additional_field_create(name, type, entity, options?, group?, description?, alwaysVisible?, isPublic?, additionalConfigs?)`

@@ -61,6 +61,7 @@ Basta pedir, por exemplo:
 | `references/acoes-manuais.md` | 10 guias passo a passo (WhatsApp, equipe, horários, ativação…) |
 | `references/modelos-por-segmento.md` | Modelos: varejo, educação, B2B/agência, saúde/estética, advocacia, imobiliária |
 | `references/lgpd-boas-praticas.md` | LGPD e boas práticas de mensagens |
+| `references/armadilhas-api.md` | Armadilhas da API (contagem, paginação, lote, credenciais), **a validar** pelo MCP |
 | `references/importacao.md` | Importação de base |
 | `references/checklist-golive.md` | Checklist de go-live |
 | `references/operacao.md` | Rotinas de gestão e relatórios |
@@ -68,3 +69,5 @@ Basta pedir, por exemplo:
 
 ## Histórico
 Testada em 27/11/2026 em três cenários: estética (B2C), agência de marketing (B2B) e advocacia (implementação completa). Os comportamentos do MCP descobertos nesses testes estão documentados nos arquivos de referência.
+
+Em 27/11/2026 entraram as armadilhas da API levantadas pelo time no `datacrazy-agent-plugin` (`references/armadilhas-api.md`), marcadas como **a validar** pelo MCP.

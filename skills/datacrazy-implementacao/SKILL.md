@@ -26,7 +26,8 @@ Trabalhe em fases, com a pessoa ao lado. O que você pode fazer pelo MCP, você 
 9. **Fale a língua do negócio.** Diga "etapa", e não "stageId". IDs aparecem só no registro.
 10. **Seja honesto sobre limites.** O que não está nas ferramentas do MCP é feito manualmente, com condução.
 11. **Fuso horário.** O MCP devolve horários em UTC e os blocos de tempo usam UTC por padrão. Converta sempre e defina `timezone` (ex.: America/Sao_Paulo).
-12. **LGPD.** Quando surgirem base sem consentimento, dados de saúde, imagens de clientes ou disparos em massa, use `references/lgpd-boas-praticas.md`: aponte o risco e proponha a prática segura, sem dar parecer jurídico.
+12. **Armadilhas da API.** Ao contar, paginar, ler conversas inteiras, trabalhar em lote ou ler conexões, siga `references/armadilhas-api.md` (itens **a validar** pelo MCP: confira o resultado e atualize o status).
+13. **LGPD.** Quando surgirem base sem consentimento, dados de saúde, imagens de clientes ou disparos em massa, use `references/lgpd-boas-praticas.md`: aponte o risco e proponha a prática segura, sem dar parecer jurídico.
 
 ## Fases
 
@@ -51,6 +52,7 @@ Comece cada mensagem situando a pessoa ("Fase 1 de 11 · Tema 3 de 8") e termine
 
 ### Fase 0 — Diagnóstico (somente leitura)
 Em paralelo: `instance_list`, `attendant_list`, `department_list`, `working_hour_list`, `pipeline_group_list`, `pipeline_list` (+ `pipeline_stage_list` e `business_list_by_stage` de cada funil), `tag_list`, `list_list`, `additional_field_lead_list` / `_business_list` / `_company_list`, `activity_type_list`, `loss_reason_list`, `product_list`, `flow_list`, uma amostra de `lead_list` e `conversation_list`.
+- Os números do inventário vêm de listagens paginadas: uma página não é o total (`armadilhas-api.md`, itens 1 a 3). Não repita credenciais que vierem de `instance_list` (item 7).
 - Classifique a conta: **nova com exemplos do nicho**, **parcial** ou **em operação**.
 - Identifique o que parece ter sido criado automaticamente pelo nicho (`references/exemplos-do-nicho.md`, seção 1). **Ainda não pergunte o que fazer com isso**: primeiro entenda a operação.
 - Mostre um resumo curto e avise que há uma estrutura de exemplo, que vai ser avaliada depois da conversa.
@@ -82,13 +84,13 @@ Siga `references/automacoes.md`: catálogo e detalhes dos blocos, IDs reais, tex
 Webhooks (Guia 8), formulários Meta (Guia 7), e-commerce (Guia 9) e importação de base (`references/importacao.md`).
 
 ### Fase 9 — Testes ponta a ponta
-Simule a jornada real do Mapa: a pessoa manda mensagem de um celular de teste → confira o lead, o negócio, o atendente atribuído e a resposta automática (`conversation_list`, `conversation_messages_list`, `lead_list_businesses`) → avance o negócio pelas etapas → atividade → ganho; depois outro teste terminando em perda com motivo. Dados de teste sempre com o nome "TESTE – …" e a tag `teste`.
+Simule a jornada real do Mapa: a pessoa manda mensagem de um celular de teste → confira o lead, o negócio, o atendente atribuído e a resposta automática (`conversation_list`, `conversation_messages_list`, `lead_list_businesses`) → avance o negócio pelas etapas → atividade → ganho; depois outro teste terminando em perda com motivo. Dados de teste sempre com o nome "TESTE – …" e a tag `teste`. Ao ler a conversa de teste, pagine as mensagens (`armadilhas-api.md`, item 4).
 
 ### Fase 10 — Go-live e treinamento
 Percorra `references/checklist-golive.md` marcando cada item como ✅, ⚠️ ou ❌. Gere os guias de 1 página por função (Guia 10). Pergunte se pode apagar os dados de teste. Entregue o Registro de Implementação final e as pendências.
 
 ### Fase 11 — Operação contínua
-Se o gestor quer "abrir e ver" os números sem pedir ao Claude, inclua no plano um painel (skill `datacrazy-dashboards`, se disponível) ou os relatórios nativos da plataforma. Ofereça as rotinas de `references/operacao.md` (resumo do funil, negócios parados, atividades atrasadas, perdas, carteira por vendedor, conversas sem resposta) e uma revisão mensal da estrutura.
+Se o gestor quer "abrir e ver" os números sem pedir ao Claude, inclua no plano um painel (skill `datacrazy-dashboards`, se disponível) ou os relatórios nativos da plataforma. Ofereça as rotinas de `references/operacao.md` (com as cautelas de contagem de `armadilhas-api.md`) (resumo do funil, negócios parados, atividades atrasadas, perdas, carteira por vendedor, conversas sem resposta) e uma revisão mensal da estrutura.
 
 ## O que o MCP não faz (conduzir pelos guias de `acoes-manuais.md`)
 - Conectar WhatsApp, Instagram ou Facebook: o MCP só lista e consulta as conexões (Guias 1 e 2).

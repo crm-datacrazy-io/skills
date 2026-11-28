@@ -102,7 +102,7 @@ Faça para **cada** automação criada (todas foram salvas desligadas):
 **Verificar:** `lead_list` com o dado do teste.
 
 ## Guia 9 — Integração com e-commerce (Tray, Yampi)
-1. Na área de integrações do Datacrazy, conecte a loja com as credenciais dela (chave/token fornecidos pela plataforma da loja).
+1. Na área de integrações do Datacrazy, conecte a loja com as credenciais dela (chave/token fornecidos pela plataforma da loja). A pessoa cola a credencial direto na plataforma, **nunca no chat**. Se ela colar no chat, siga "Credencial colada no chat" em `armadilhas-api.md`.
 2. Eu crio as automações com o gatilho correspondente (pedido criado, carrinho abandonado etc., conforme `flow_block_details`).
 3. Teste com um pedido de teste.
 
