@@ -5,6 +5,7 @@ Skills do Claude para quem usa o **CRM Datacrazy**. Cada skill ensina o Claude a
 | Skill | Para quem | O que faz |
 | --- | --- | --- |
 | [datacrazy-implementacao](skills/datacrazy-implementacao) | Clientes e implantadores | Implementação completa da operação comercial em 11 fases: diagnóstico, onboarding, plano, estrutura, funis, automações, testes, go-live e operação contínua. |
+| [datacrazy-automacoes](skills/datacrazy-automacoes) | Quem monta automações | Construir, revisar, depurar e documentar automações (fluxos) do editor do Datacrazy, com validador de JSON e organizador de layout. Autor: Marcos Miranda. |
 
 ## Pré-requisitos
 - Conta Datacrazy ativa.
